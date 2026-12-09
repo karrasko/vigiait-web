@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vigía IT — Your IT department, monitored 24/7</title>
+<meta name="description" content="Your IT department, fully remote: 24/7 monitoring, security, verified backup and support for small and mid-sized businesses without in-house IT. Free express audit.">
+<link rel="canonical" href="https://vigiait.es/en/">
+<link rel="alternate" hreflang="es" href="https://vigiait.es/">
+<link rel="alternate" hreflang="en" href="https://vigiait.es/en/">
+<link rel="alternate" hreflang="x-default" href="https://vigiait.es/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0E14'/%3E%3Cpath d='M15 4 A13 13 0 0 1 28 17' fill='none' stroke='%235AC8E0' stroke-width='2' stroke-linecap='round' opacity='.45'/%3E%3Cpath d='M15 8.5 A8.5 8.5 0 0 1 23.5 17' fill='none' stroke='%235AC8E0' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M15 17 L26 8' stroke='%235AC8E0' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='15' cy='17' r='3.2' fill='%235AC8E0'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0A0E14">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vigiait.es/en/">
+<meta property="og:title" content="Vigía IT — Your IT department, monitored 24/7">
+<meta property="og:description" content="Your IT department, fully remote: 24/7 monitoring, security, verified backup and support for SMEs without in-house IT. Free express audit.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <svg class="logo" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path class="arc dim" d="M15 4 A13 13 0 0 1 28 17"/>
+        <path class="arc" d="M15 8.5 A8.5 8.5 0 0 1 23.5 17"/>
+        <path class="arc sweep" d="M15 17 L26 8"/>
+        <circle class="node" cx="15" cy="17" r="3.2"/>
+      </svg>
+      <span>Vigía<small>Managed IT · MSP</small></span>
+    </a>
+    <nav class="links">
+      <a class="navlink" href="#problem">The problem</a>
+      <a class="navlink" href="#services">What we do</a>
+      <a class="navlink" href="#plans">Plans</a>
+      <a class="btn btn-primary" href="#contact">Free audit</a>
+      <a class="navlink" href="/" title="Español" aria-label="Español" style="font-family:var(--mono);letter-spacing:.08em;">ES</a>
+      <button class="theme-toggle" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow reveal d1">24/7 monitoring · Response &lt; 2 h</span>
+        <h1 class="reveal d2">Your IT department,<br><em>watching</em> while you work.</h1>
+        <p class="lede reveal d3">We detect and fix the problems in your network, backups and security before your team even notices. No in-house IT. Fully remote, wherever you are. From&nbsp;€80/month.</p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-primary" href="#contact">Request a free audit</a>
+          <a class="btn btn-ghost" href="#plans">See plans</a>
+        </div>
+        <div class="trust-row reveal d4">
+          <span>verified backup</span>
+          <span>GDPR-ready</span>
+          <span>no lock-in</span>
+        </div>
+      </div>
+
+      <!-- LIVE CONSOLE = product demo -->
+      <div class="console" role="img" aria-label="Live monitoring panel: 99.98% uptime, 0 open incidents, average response 1 minute 42 seconds, and a log of events resolved automatically.">
+        <div class="console-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="title">vigía · operations center</span>
+          <span class="live"><span class="pulse"></span>live</span>
+        </div>
+        <div class="tiles">
+          <div class="tile"><div class="k">Uptime</div><div class="v ok" id="uptime">99.98<span class="u">%</span></div></div>
+          <div class="tile"><div class="k">Incidents</div><div class="v">0<span class="u"> open</span></div></div>
+          <div class="tile"><div class="k">Avg. response</div><div class="v" id="mttr">1m 42s</div></div>
+        </div>
+        <div class="spark">
+          <div class="spark-head"><span class="lbl">Network latency — 24 h</span><span class="val" id="sparkval">14 ms</span></div>
+          <svg class="sparkline" viewBox="0 0 300 52" preserveAspectRatio="none" aria-hidden="true">
+            <path class="spark-path" id="sparkPath" d="M0,40 L20,36 L40,38 L60,30 L80,33 L100,24 L120,28 L140,20 L160,26 L180,16 L200,22 L220,14 L240,19 L260,12 L280,17 L300,11"/>
+            <circle class="spark-end" id="sparkDot" cx="300" cy="11" r="3"/>
+          </svg>
+        </div>
+        <div class="feed" id="feed" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORITY STRIP -->
+  <div class="wrap">
+    <div class="stack-strip">
+      <span class="cap">A professional stack, not antivirus + router</span>
+      <div class="tools">
+        <span>Grafana</span><span>Prometheus</span><span>WireGuard</span><span>Restic</span>
+        <span>pfSense</span><span>Ansible</span><span>GCP</span><span>CrowdSec</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIN -->
+  <section class="band" id="problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Sound familiar?</span>
+        <h2>What happens to an SME with nobody watching</h2>
+        <p>These aren't rare problems. They're the ones that stop a company on a Tuesday morning.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="idx">NETWORK</div><h4>The WiFi drops at the worst moment</h4><p>An unmanaged ISP router, no segmentation, no redundancy. When it fails, everything stops.</p></div>
+        <div class="card"><div class="idx">DATA</div><h4>Nobody knows when the last backup ran</h4><p>And if something breaks, you can lose weeks of work. A backup that isn't verified isn't a backup.</p></div>
+        <div class="card"><div class="idx">SECURITY</div><h4>Ransomware stops you for days</h4><p>SMEs are the preferred target. The average cost of an attack: tens of thousands between ransom and lost business.</p></div>
+        <div class="card"><div class="idx">SUPPORT</div><h4>The "IT friend" takes three days</h4><p>When something breaks you depend on someone with other clients and other priorities.</p></div>
+        <div class="card"><div class="idx">COMPLIANCE</div><h4>Fines for missing technical measures</h4><p>If you handle customer data without proper protection, the liability is yours.</p></div>
+        <div class="card"><div class="idx">REMOTE</div><h4>Remote work without a VPN</h4><p>Staff connecting over exposed remote desktop or with passwords shared over chat.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="band" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">What we do</span>
+        <h2>One owner for your whole infrastructure</h2>
+        <p>What the panel above watches, running in your company every day — delivered remotely.</p>
+      </div>
+      <div class="caps">
+        <div class="cap"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></span><div><h4>Continuous monitoring</h4><p>Network, servers and critical devices under 24/7 watch. Alerts before the problem reaches the user.</p></div></div>
+        <div class="cap"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/></svg></span><div><h4>Real security</h4><p>Firewall, DNS filtering, EDR and email protected with SPF/DKIM/DMARC. The defense an antivirus doesn't give.</p></div></div>
+        <div class="cap"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"/><path d="M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/></svg></span><div><h4>Verified backup</h4><p>Automatic copies to the cloud and a periodic restore test. If it can't be restored, it doesn't count.</p></div></div>
+        <div class="cap"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></span><div><h4>Support that responds</h4><p>Someone who picks up and solves it, with committed response times. Not a ticket lost in a queue.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REMOTE / LANGUAGE -->
+  <section class="band" id="remote">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Remote-first, wherever you are</h2>
+        <p>Monitoring, security, backup and support are delivered over the internet, so where you are doesn't change what you get.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="idx">ANYWHERE</div><h4>Fully remote delivery</h4><p>Everything but physical hardware is done remotely. Setup is guided step by step, or handled on a one-off visit when it's truly needed.</p></div>
+        <div class="card"><div class="idx">SETUP</div><h4>Set up remotely, guided</h4><p>Onboarding is done remotely and walked through step by step. An on-site visit only when hardware genuinely needs hands on it.</p></div>
+        <div class="card"><div class="idx">ONE CONTACT</div><h4>A single person who owns it</h4><p>Not a call-center queue. One engineer who knows your setup and is accountable for it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="band" id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Plans</span>
+        <h2>Clear pricing. No lock-in.</h2>
+        <p>Pick the level your company needs. No fine print, no surprises on the invoice.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <div class="pname">Base</div>
+          <div class="price">€80–120<span class="per"> /mo</span></div>
+          <p class="pdesc">To know what's happening in your network before problems arrive.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>24/7 monitoring of network and critical devices</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Proactive alerts before failure</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Scheduled patching and updates</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Remote support (2 h/mo) + monthly report</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Start with Base</a>
+        </div>
+        <div class="plan feat">
+          <span class="tag">Recommended</span>
+          <div class="pname">Infrastructure</div>
+          <div class="price">€150–200<span class="per"> /mo</span></div>
+          <p class="pdesc">The complete IT a 5–20 person company needs to stop worrying.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Everything in Base</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Segmented professional WiFi</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>VPN for secure remote access</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Verified, automatic cloud backup</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Firewall + DNS filtering + lightweight EDR</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Start with Infrastructure</a>
+        </div>
+        <div class="plan">
+          <div class="pname">Total</div>
+          <div class="price">€250–400<span class="per"> /mo</span></div>
+          <p class="pdesc">To take IT completely off your mind.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Everything in Infrastructure</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Managed identities (SSO + MFA)</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Active security monitoring</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Incident response included</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Onboarding + quarterly review</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Start with Total</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER -->
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Vigía</span>
+        <h2>Not "the IT guy". Your IT department.</h2>
+      </div>
+      <div class="founder">
+        <span class="av">MC</span>
+        <p><strong>Behind this is a site reliability engineer (SRE), not a salesperson.</strong> Manuel Carrasco — Telecommunications Engineer specialized in cloud, networks and automation. The same discipline that keeps large systems running, applied to your business.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + FORM -->
+  <section class="band" id="contact">
+    <div class="wrap cta-grid">
+      <div>
+        <span class="eyebrow">Free express audit</span>
+        <h2>We tell you the risks you have right now.</h2>
+        <p class="lede">We review your domain, email, website and continuity using public signals and hand you a clear report. No commitment, nothing touched.</p>
+        <div class="metric-line">
+          <div><span class="m">20 min</span><span class="l">How long it takes</span></div>
+          <div><span class="m">€0</span><span class="l">What it costs</span></div>
+          <div><span class="m">1 report</span><span class="l">What you get</span></div>
+        </div>
+      </div>
+      <form class="lead" id="leadForm" action="mailto:hola@vigiait.es" method="post">
+        <h3>Request your audit</h3>
+        <p class="sub">We reply within 24 business hours.</p>
+        <div class="frow">
+          <div class="fg"><label for="name">Name</label><input id="name" name="name" placeholder="Jane Doe" required></div>
+          <div class="fg"><label for="company">Company</label><input id="company" name="company" placeholder="Your company" required></div>
+        </div>
+        <div class="fg"><label for="email">Email</label><input id="email" type="email" name="email" placeholder="you@company.com" required></div>
+        <div class="frow">
+          <div class="fg"><label for="phone">Phone</label><input id="phone" type="tel" name="phone" placeholder="+34 600 000 000"></div>
+          <div class="fg"><label for="employees">Employees</label>
+            <select id="employees" name="employees" required>
+              <option value="" disabled selected>Select</option>
+              <option>1 to 4</option><option>5 to 10</option><option>11 to 20</option><option>More than 20</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg"><label for="issue">Biggest technical problem</label>
+          <select id="issue" name="issue">
+            <option value="" disabled selected>The most urgent one</option>
+            <option>WiFi or internet that fails</option>
+            <option>No reliable backup</option>
+            <option>Worried about viruses or cyberattacks</option>
+            <option>Nobody to fix problems</option>
+            <option>Remote access / teleworking</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">I want my free audit</button>
+        <p class="fine">No spam. Your data is only used to contact you.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span class="brand"><svg class="logo" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path class="arc dim" d="M15 4 A13 13 0 0 1 28 17"/><path class="arc" d="M15 8.5 A8.5 8.5 0 0 1 23.5 17"/><path class="arc" d="M15 17 L26 8"/><circle class="node" cx="15" cy="17" r="3.2"/></svg> Vigía</span>
+    <span class="mono">Managed IT for SMEs · fully remote, worldwide · based in Spain</span>
+    <span><a href="mailto:hola@vigiait.es">hola@vigiait.es</a> · <a href="/">Español</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var stored=null; try{stored=localStorage.getItem('ss-theme');}catch(e){}
+  if(stored){root.setAttribute('data-theme',stored);}
+  var btn=document.getElementById('themeBtn');
+  if(btn){btn.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur){cur=window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('ss-theme',next);}catch(e){}
+  });}
+
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  var events=[
+    {c:'ok',t:'Backup verified — Madrid site',time:'now'},
+    {c:'ok',t:'Security patch applied — 12 devices',time:'2m'},
+    {c:'warn',t:'TLS certificate expires in 21 days — renewal scheduled',time:'8m'},
+    {c:'ok',t:'VPN stable — 8 remote users',time:'15m'},
+    {c:'ok',t:'Anti-malware scan — no threats',time:'26m'},
+    {c:'ok',t:'Test restore — intact',time:'41m'}
+  ];
+  var feed=document.getElementById('feed'); var fi=0; var MAX=4;
+  function row(e){
+    var d=document.createElement('div'); d.className='feed-row';
+    d.innerHTML='<span class="chip '+e.c+'">'+(e.c==='ok'?'ok':'alert')+'</span><span class="txt">'+e.t+'</span><span class="t">'+e.time+'</span>';
+    return d;
+  }
+  if(feed){
+    for(var i=0;i<MAX;i++){var e=events[i%events.length]; var r=row(e); r.style.animationDelay=(0.6+i*0.12)+'s'; feed.appendChild(r); fi++;}
+    if(!reduce){
+      setInterval(function(){
+        var e=events[fi%events.length]; fi++;
+        var r=row(e); feed.appendChild(r);
+        if(feed.children.length>MAX){feed.removeChild(feed.firstChild);}
+      },3200);
+    }
+  }
+
+  if(!reduce){
+    var vals=[14,13,15,12,14,11,13,10]; var vi=0;
+    var sv=document.getElementById('sparkval');
+    setInterval(function(){ if(sv){sv.textContent=vals[vi%vals.length]+' ms'; vi++;} },2600);
+    var up=document.getElementById('uptime');
+    var ups=['99.98','99.99','99.98','99.97']; var ui=0;
+    setInterval(function(){ if(up){up.firstChild.nodeValue=ups[ui%ups.length]; ui++;} },4000);
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var f=document.getElementById('leadForm'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){var el=document.getElementById(id);return el?el.value.trim():'';};
+    var subject='Audit request — '+(v('company')||'no company');
+    var lines=['Name: '+v('name'),'Company: '+v('company'),'Email: '+v('email'),
+               'Phone: '+v('phone'),'Employees: '+v('employees'),'Biggest problem: '+v('issue')];
+    window.location.href='mailto:hola@vigiait.es?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+  });
+})();
+</script>
+</body>
+</html>
